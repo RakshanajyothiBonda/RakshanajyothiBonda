@@ -44,4 +44,13 @@ I'm a passionate learner interested in software development, programming, and ex
 
 ---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RakshanajyothiBonda&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RakshanajyothiBonda&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
+
+---
+
 ⭐ Thanks for visiting my profile! Keep learning and keep growing! 🚀
